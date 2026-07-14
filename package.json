@@ -1,0 +1,38 @@
+{
+  "name": "claude-kimi-cli",
+  "version": "1.0.0",
+  "description": "Claude Code destekli Kimi API terminal asistanı. Komut satırında 'kimi' yazarak Kimi modelleriyle sohbet edin.",
+  "main": "src/chat.js",
+  "bin": {
+    "kimi": "./bin/kimi.js"
+  },
+  "scripts": {
+    "start": "node bin/kimi.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "kimi",
+    "moonshot",
+    "cli",
+    "ai",
+    "chatbot",
+    "terminal",
+    "claude-code"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beratmemisoglu79-dotcom/claude-kimi-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/beratmemisoglu79-dotcom/claude-kimi-cli/issues"
+  },
+  "homepage": "https://github.com/beratmemisoglu79-dotcom/claude-kimi-cli#readme"
+}
